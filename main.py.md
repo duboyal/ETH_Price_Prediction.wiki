@@ -66,6 +66,7 @@ find_matches is blah blah
         # Convert our list of Matches into a list of Nodes:
         nodes: List[Node] = to_nodes(matches)
 ```
+nodes is a list of node objects where node objects have xyz
 to_nodes is blah blah
 ```python
         
