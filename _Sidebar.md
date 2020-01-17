@@ -5,7 +5,7 @@
 1. [main.py](main.py#main)
 2. [headerfooter.py](headerfooter.py#headerfooter)
 
-### Objects:
+### Objects in code:
 1. [Problem](README.md#problem)
 2. [Dataset](README.md#Dataset)
 3. [File Descriptions](README.md#File-Descriptions)
