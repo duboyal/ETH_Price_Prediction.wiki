@@ -1,7 +1,7 @@
 
 # Components:
 ### Pages:
-1. [Problem](main.md#problem)
+1. [main.py](main.md#problem)
 
 ### Objects:
 1. [Problem](README.md#problem)
