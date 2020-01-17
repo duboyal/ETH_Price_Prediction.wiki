@@ -41,6 +41,9 @@ def main(file=None, custom_module=None):
         
         # Clean up each of the lines:
         lines = clean(lines)                    # clean() is found in textutil.py
+'''
+clean is blah blah blah
+'''python
         lines = remove_headers_footers(lines)   # remove_headers_footers() is in headerfooter.py
         
         # Put the line breaks back in, then clean again based on the custom module:
