@@ -49,23 +49,40 @@ patternsets is blah blah
 clean is blah blah blah
 ```python
         lines = remove_headers_footers(lines)   # remove_headers_footers() is in headerfooter.py
-        
+```
+remove_headers_footers is blah blah
+```python
         # Put the line breaks back in, then clean again based on the custom module:
         text = "\n".join(lines)
         text = module.custom_clean(text)
-
+```
+module.custom_clean() is blah blah
+```python
         # Find all of the matches in the document to the regexes we defined as pattern sets:
         matches = find_matches(text, pattern_sets)
-        
+```
+find_matches is blah blah
+```python
         # Convert our list of Matches into a list of Nodes:
         nodes: List[Node] = to_nodes(matches)
+```
+to_nodes is blah blah
+```python
         
         # Determine which of these are valid and not duplicates:
         valid_nodes = filter_valid_nodes(pattern_sets, nodes)
+```
+filter_valid_nodes is blah blah
+```python
         valid_nodes = dedupe_nodes(len(pattern_sets), valid_nodes)
-        
+```
+dedupe_nodes is blah blah
+```python
         # Set the levels for each valid Node:
         set_levels(valid_nodes, 0)
+```
+set_levels is blah blah
+```python
         print(valid_nodes)
         
         # Make a list of all the valid Nodes in dictionary form:
