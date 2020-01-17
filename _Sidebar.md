@@ -1,4 +1,4 @@
-SAMPLE MARKDOWN CODE 
+
 # Deep Learning with Metadata
 ## Overview:
 1. [Problem](README.md#problem)
