@@ -2,7 +2,7 @@ SAMPLE MARKDOWN CODE
 # Outliner
 ## Files:
 1. [main.py](main.md#problem)
-1. [headerfooter.py](headerfooter.py.md#headerfooter)
+2. [headerfooter.py](headerfooter.py.md#headerfooter)
 
 
 ## Overview:
