@@ -1,2 +1,3 @@
 new page2
-[Back](Home)
+
+* [Back](Home)
