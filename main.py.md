@@ -25,6 +25,8 @@ def main(file=None, custom_module=None):
     
     # Get the base name for the file and the custom module (e.g. dir/File.txt -> File)
     base_file_name = get_base_file_name(file) # a function from textutil, returns a string
+    # parameter that gets passed in is what you edit in config file
+    # from config file is where you pass in file
     module_name = get_base_file_name(custom_module)
     
     # Loads in the custom module (not quite sure how this block works but it's boilerplate):
