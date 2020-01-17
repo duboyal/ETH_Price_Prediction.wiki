@@ -1,5 +1,6 @@
 
 # Components:
+[Home](Home#Home)
 ### Pages:
 1. [main.py](main.md#problem)
 
