@@ -5,6 +5,7 @@ import ntpath
 from typing import List
 import pandas
 import plac
+
 from outline.headerfooter import remove_headers_footers
 from outline.node import Node, set_levels, to_nodes, filter_valid_nodes, dedupe_nodes
 from outline.patternmatch import find_matches
