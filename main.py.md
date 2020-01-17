@@ -13,14 +13,14 @@ from outline.patternmatch import find_matches
 from outline.textutil import clean, get_base_file_name
 ```
 boiler plate for custom module load in 
-```
+```python
 @plac.annotations(
     file=("File", "option", "file", str),
     custom_module=("Custom Module", "option", "custom_module", str)
 )
 ```
 beggining of MAIN
-```
+```python
 def main(file=None, custom_module=None):
     # gets base name e.g file.txt -> file
     base_file_name = get_base_file_name(file)
