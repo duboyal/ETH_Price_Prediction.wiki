@@ -1,8 +1,8 @@
 SAMPLE MARKDOWN CODE 
 # Outliner
 ## Files:
-1. [main.py](main.md#problem)
-2. [headerfooter.py](headerfooter.py.md#headerfooter)
+1. [main.py](main.py#problem)
+2. [headerfooter.py](headerfooter.py#headerfooter)
 
 
 ## Overview:
