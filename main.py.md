@@ -36,7 +36,7 @@ def main(file=None, custom_module=None):
     # Load in the different regular expressions from the custom module (first function with regexes):
     pattern_sets = module.get_patterns()
 ```
-patternsets is blah blah
+patternsets is a list of [PatternSet](patternet) objects
 ```python
     with open(file) as f:
         # Create a list of each of the lines in the document:
