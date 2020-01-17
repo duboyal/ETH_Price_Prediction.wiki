@@ -2,8 +2,8 @@
 # Components:
 [Home](Home#Home)
 ### Pages:
-1. [main.py](main.md#main)
-2. [headerfooter.py](headerfooter.py.md#headerfooter)
+1. [main.py](main.py#main)
+2. [headerfooter.py](headerfooter.py#headerfooter)
 
 ### Objects:
 1. [Problem](README.md#problem)
