@@ -33,10 +33,12 @@ def main(file=None, custom_module=None):
     spec = importlib.util.spec_from_file_location(module_name, custom_module)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
-    
+
     # Load in the different regular expressions from the custom module (first function with regexes):
     pattern_sets = module.get_patterns()
-
+```
+patternsets is blah blah
+```python
     with open(file) as f:
         # Create a list of each of the lines in the document:
         lines = f.readlines()
