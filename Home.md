@@ -11,11 +11,9 @@ SAMPLE MARKDOWN CODE
 7. [textutil.py](textutil.py#textutil)
 
 ## Objects in code:
-1. [Problem](thisone.md#problem)
-2. [Dataset](README.md#Dataset)
-3. [File Descriptions](README.md#File-Descriptions)
-4. [LSUN/](README.md#LSUN)
-5. [Plugin/](README.md#Plugin)
+1. [Node Object](nodeobject#nodeobject)
+2. [Patternset Object](patternsetobject#nodeobject)
+
 
 
 
