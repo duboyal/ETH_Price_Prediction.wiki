@@ -9,7 +9,7 @@ SAMPLE MARKDOWN CODE
 5. [patternmatch.py](patternmatch.py#patternmatch)
 6. [patternset.py](patternset.py#patternset)
 7. [textutil.py](textutil.py#textutil)
-8. [custom_module.py](custom_module.py#custom_module)
+8. [customMod.py](customMod.py#custommod)
 
 ## Objects in code:
 1. [Node Object](nodeobject#nodeobject)
